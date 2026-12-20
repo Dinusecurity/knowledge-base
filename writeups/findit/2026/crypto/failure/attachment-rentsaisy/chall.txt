@@ -1,0 +1,4 @@
+This cipher is a failure T_T
+
+Connection Info
+ nc challctf.find-it.id 8999

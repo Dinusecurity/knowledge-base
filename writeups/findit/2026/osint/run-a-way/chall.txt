@@ -1,0 +1,13 @@
+Let’s do a little role-play!
+
+You are a CIA agent assigned to investigate a woman known by the initial “P”. She is classified as a high-risk target after illegally purchasing a Russian fighter jet that has not been demilitarized.
+
+Agent (You): “Where do I begin the search, Sir? Any confirmed sightings or leads?”
+
+Operation Chief: “We have reasons to believe that the target is hiding in plain sight. Intelligence suggests she may be lurking in the Discord server you’ve just joined a while ago, possibly disguised as one of the members.”
+
+Agent (You): “‘P’…. Could she possibly be…?!”
+
+Flag format: FindITCTF{target_real_name_fighter_jet_loc}
+
+Example: FindITCTF{benjamin_netanyahu_ben_gurion_airport}

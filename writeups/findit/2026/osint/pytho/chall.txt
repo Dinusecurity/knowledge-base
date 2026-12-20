@@ -1,0 +1,5 @@
+Hey so my roommate has been gone for about a month now ??? and I'm really starting to worry. The last thing she told me was that she was traveling to meet a twitter mutual who goes by @pythianess. Since then, I haven’t heard from her. If anyone can help identify who this “pythianess” person is, or has any idea where my roommate might have gone, I’d really appreciate it!
+
+FLAG FORMAT: FindITCTF{FIRSTNAME_LASTNAME_ISLAND}
+
+(ALL CAPITALIZED, ISLAND is a specific place name and not a country)

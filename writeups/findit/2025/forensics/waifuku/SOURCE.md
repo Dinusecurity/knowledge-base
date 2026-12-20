@@ -1,0 +1,8 @@
+# Sumber
+
+- URL sumber: https://github.com/Find-IT-UGM/CTF-2025-Writeup/tree/main/Forensic/Waifuku
+- Author / tim penulis: Find-IT-UGM (panitia FindIT 2025)
+- Kompetisi: findit 2025
+- Babak: tidak disebut di repo (writeup resmi panitia)
+- Kategori: forensics
+- Tanggal diambil: 2026-12-20

@@ -1,0 +1,9 @@
+The digital bansos (public aid) funds of the Republic of Konoha were wiped out overnight! Their defense systems were burned down from the inside.
+
+We only managed to salvage the debris from the crime scene: a classified exported transaction log, fragmented hexadecimal codes, and a nearly destroyed server memory dump.
+
+Your task is to investigate these files. Netizens of Konoha cannot stay silent! Piece together the digital traces to track down the true culprit's identity.
+
+Flag Format:
+
+FindITCTF{<address><message1><message2><message3>}

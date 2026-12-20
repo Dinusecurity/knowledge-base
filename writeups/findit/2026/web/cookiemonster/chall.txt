@@ -1,0 +1,7 @@
+Cookie Monster membuat sebuah website untuk menyimpan semua resep yang ia ketahui dan kata orang-orang sih ada resep rahasia yang dijaga sangat ketat, tetapi.. apakah benar begitu??
+
+Connection Info
+http://challctf.find-it.id:7302
+
+hint:
+check JWT kid dengan legacy secret adminrecipe

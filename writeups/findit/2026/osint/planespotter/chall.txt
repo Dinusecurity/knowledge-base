@@ -1,0 +1,7 @@
+Waktu itu aku lagi di bandara, dan tiba-tiba seseorang menarik perhatianku. Sayangnya sebelum sempat kenalan, dia udah pergi. Yang aku punya cuma foto ini... Bantuin aku dong kapan kejadiannya, di mana, sama cariin akun Instagram-nya ?
+
+flag format = FindITCTF{username_kode IATA bandara_tanggal_bulan_tahun}
+
+(Penanggalan dalam bahasa indonesia)
+
+CONTOH: FindITCTF{username_YIA_2_Mei_2026)

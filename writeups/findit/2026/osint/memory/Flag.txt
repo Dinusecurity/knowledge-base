@@ -1,0 +1,7 @@
+The picture is be coordinate at near Tokyo Skytree Sumida city
+Koordinat desimal 35.7097837, 139.8087756 jika diubah ke format DMS (Degrees, Minutes, Seconds) adalah sebagai berikut:
+Lintang (Latitude): 35° 42' 35.22" N
+Bujur (Longitude): 139° 48' 31.59" E 
+sehingga mengikuti format di dapatkan:
+
+FindITCTF{35_42_35_N_139_48_31_E}

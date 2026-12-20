@@ -1,0 +1,1 @@
+A disk image from a researcher’s workstation was recovered during an investigation. Examine the image and determine what was left behind.

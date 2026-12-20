@@ -1,0 +1,4 @@
+In the kingdom of Demacia, a magical defense system called the Demacia Shield protects the kingdom's secret data. As a spy from Noxus, your mission is to breach Demacia's defenses and steal the kingdom's hidden secrets.
+
+connection info:
+http://challctf.find-it.id:7401
