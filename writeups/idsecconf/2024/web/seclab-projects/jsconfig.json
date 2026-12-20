@@ -1,0 +1,8 @@
+{
+  "compilerOptions": {
+    "paths": {
+      "@db": ["./prisma/db.js"],
+      "@/*": ["./src/*"]
+    }
+  }
+}

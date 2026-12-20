@@ -1,0 +1,23 @@
+# PETIR CTF
+
+Indeks writeup/soal untuk `petir` (diambil 2026-12-20). Kolom *link folder* relatif terhadap folder ini. Tiap folder punya `SOURCE.md` (URL sumber, penulis, babak, tanggal ambil, file >50MB yang tidak disimpan).
+
+Catatan: folder `_full-event-writeups/<tim>/` berisi writeup satu event dalam satu dokumen (PDF/MD) yang memuat banyak soal; tidak dipecah per soal.
+
+| Tahun | Babak | Kategori | Soal | Link folder | Sumber |
+|---|---|---|---|---|---|
+| 2024 | petir all-for-all | crypto | genius-admire-simplicity | [2024/crypto/genius-admire-simplicity](2024/crypto/genius-admire-simplicity/) | [PETIRsec (arsip soal + solver)](https://github.com/PETIRsec/ctf-archive/tree/main/petir-all-for-all/Cryptography/genius-admire-simplicity) |
+| 2024 | petir all-for-all | crypto | idiots-admire-complexity | [2024/crypto/idiots-admire-complexity](2024/crypto/idiots-admire-complexity/) | [PETIRsec (arsip soal + solver)](https://github.com/PETIRsec/ctf-archive/tree/main/petir-all-for-all/Cryptography/idiots-admire-complexity) |
+| 2024 | petir all-for-all | crypto | rsa-again-until-become-associate-in-big4 | [2024/crypto/rsa-again-until-become-associate-in-big4](2024/crypto/rsa-again-until-become-associate-in-big4/) | [PETIRsec (arsip soal + solver)](https://github.com/PETIRsec/ctf-archive/tree/main/petir-all-for-all/Cryptography/rsa-again-until-become-associate-in-big4) |
+| 2024 | petir all-for-all | forensics | gaemshark | [2024/forensics/gaemshark](2024/forensics/gaemshark/) | [PETIRsec (arsip soal + solver)](https://github.com/PETIRsec/ctf-archive/tree/main/petir-all-for-all/Forensics/gaemshark) |
+| 2024 | petir all-for-all | forensics | perfect-network-graphics | [2024/forensics/perfect-network-graphics](2024/forensics/perfect-network-graphics/) | [PETIRsec (arsip soal + solver)](https://github.com/PETIRsec/ctf-archive/tree/main/petir-all-for-all/Forensics/perfect-network-graphics) |
+| 2024 | petir all-for-all | forensics | pithecanthropus | [2024/forensics/pithecanthropus](2024/forensics/pithecanthropus/) | [PETIRsec (arsip soal + solver)](https://github.com/PETIRsec/ctf-archive/tree/main/petir-all-for-all/Forensics/pithecanthropus) |
+| 2024 | petir all-for-all | misc-stego | baby-blockchainopensourceintelligence | [2024/misc-stego/baby-blockchainopensourceintelligence](2024/misc-stego/baby-blockchainopensourceintelligence/) | [PETIRsec (arsip soal + solver)](https://github.com/PETIRsec/ctf-archive/tree/main/petir-all-for-all/Misc/baby-blockchainopensourceintelligence) |
+| 2024 | petir all-for-all | pwn | dc2-tapi-insane | [2024/pwn/dc2-tapi-insane](2024/pwn/dc2-tapi-insane/) | [PETIRsec (arsip soal + solver)](https://github.com/PETIRsec/ctf-archive/tree/main/petir-all-for-all/Binary%20Exploitation/dc2-tapi-insane) |
+| 2024 | petir all-for-all | pwn | genalpha | [2024/pwn/genalpha](2024/pwn/genalpha/) | [PETIRsec (arsip soal + solver)](https://github.com/PETIRsec/ctf-archive/tree/main/petir-all-for-all/Binary%20Exploitation/genalpha) |
+| 2024 | petir all-for-all | reverse-engineering | aseng-chall | [2024/reverse-engineering/aseng-chall](2024/reverse-engineering/aseng-chall/) | [PETIRsec (arsip soal + solver)](https://github.com/PETIRsec/ctf-archive/tree/main/petir-all-for-all/Reverse%20Engineering/aseng-chall) |
+| 2024 | petir all-for-all | reverse-engineering | gnn-v1-gengi-neural-network | [2024/reverse-engineering/gnn-v1-gengi-neural-network](2024/reverse-engineering/gnn-v1-gengi-neural-network/) | [PETIRsec (arsip soal + solver)](https://github.com/PETIRsec/ctf-archive/tree/main/petir-all-for-all/Reverse%20Engineering/gnn-v1-gengi-neural-network) |
+| 2024 | petir all-for-all | reverse-engineering | line-cryptor | [2024/reverse-engineering/line-cryptor](2024/reverse-engineering/line-cryptor/) | [PETIRsec (arsip soal + solver)](https://github.com/PETIRsec/ctf-archive/tree/main/petir-all-for-all/Reverse%20Engineering/line-cryptor) |
+| 2024 | petir all-for-all | web | flaggy-store | [2024/web/flaggy-store](2024/web/flaggy-store/) | [PETIRsec (arsip soal + solver)](https://github.com/PETIRsec/ctf-archive/tree/main/petir-all-for-all/Web%20Exploitation/flaggy-store) |
+| 2024 | petir all-for-all | web | free-flag-fr-season-2 | [2024/web/free-flag-fr-season-2](2024/web/free-flag-fr-season-2/) | [PETIRsec (arsip soal + solver)](https://github.com/PETIRsec/ctf-archive/tree/main/petir-all-for-all/Web%20Exploitation/free-flag-fr-season-2) |
+| 2024 | petir all-for-all | web | petir-blog | [2024/web/petir-blog](2024/web/petir-blog/) | [PETIRsec (arsip soal + solver)](https://github.com/PETIRsec/ctf-archive/tree/main/petir-all-for-all/Web%20Exploitation/petir-blog) |
