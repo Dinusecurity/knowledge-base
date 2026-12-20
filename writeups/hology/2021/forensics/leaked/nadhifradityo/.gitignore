@@ -1,0 +1,5 @@
+memory.dmp
+outgzip/*
+outzip/*
+# leaked.zip
+leaked-89.zip
